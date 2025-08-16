@@ -68,3 +68,40 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+economic-web/
+│
+├── backend/
+│ ├── src/
+│ │ ├── config/ # Cấu hình DB, env, API keys
+│ │ ├── controllers/ # Xử lý logic request/response
+│ │ ├── models/ # Schema DB (Mongo hoặc Sequelize)
+│ │ ├── routes/ # Định nghĩa các endpoint API
+│ │ ├── middlewares/ # Auth, error handling, logging
+│ │ ├── utils/ # Hàm helper chung
+│ │ └── app.js # App khởi tạo Express
+│ ├── tests/ # Unit test & integration test
+│ ├── package.json
+│ ├── .env
+│ └── server.js # Entry point khởi chạy server
+│
+├── frontend/
+│ ├── public/ # Ảnh, favicon, static files
+│ ├── src/
+│ │ ├── assets/ # Icon, ảnh, fonts
+│ │ ├── components/ # Component UI tái sử dụng
+│ │ ├── pages/ # Trang chính (Next.js) hoặc view pages (ReactRouter)
+│ │ ├── hooks/ # Custom hooks
+│ │ ├── services/ # Gọi API từ backend
+│ │ ├── contexts/ # React Context API
+│ │ ├── utils/ # Hàm tiện ích chung
+│ │ ├── styles/ # SCSS/CSS modules
+│ │ ├── App.js
+│ │ └── main.jsx / index.js
+│ ├── package.json
+│ └── vite.config.js / next.config.js
+│
+├── README.md
+├── docker-compose.yml # Nếu chạy bằng Docker
+└── .gitignore
+💡 Giải thích nhanh

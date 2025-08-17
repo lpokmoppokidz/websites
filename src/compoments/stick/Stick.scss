@@ -1,0 +1,71 @@
+.stick-component {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  font-size: 14px;
+  transition: all 0.3s ease-in-out;
+  height: 30px;
+
+  p {
+    margin: 0;
+  }
+
+  .stick-left-placeholder,
+  .choseLanguage {
+    flex: 1;
+  }
+
+  .stick-center {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .stick-button {
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 14px;
+  }
+
+  .choseLanguage {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    select {
+      background-color: transparent;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+
+      option {
+        color: #000;
+      }
+    }
+
+    .stick-button {
+      text-decoration: none;
+      margin-left: 5px;
+    }
+  }
+
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    height: 15px;
+    transition: all 0.3s ease-in-out;
+  }
+}

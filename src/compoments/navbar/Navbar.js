@@ -21,11 +21,11 @@ const Navbar = () => {
       </div>
       <div className="navbar-right">
         <div className="search-bar">
-          <input type="text" placeholder="Search..." />
-          <CiSearch />
-          <CiHeart />
-          <MdOutlineShoppingCart />
+          <input type="text" placeholder="Search..." className="input-search" />
+          <CiSearch className="kinhLup" />
         </div>
+        <CiHeart />
+        <MdOutlineShoppingCart />
       </div>
     </div>
   );

@@ -1,20 +1,109 @@
 .hero-section {
-  padding: 0 280px;
+  padding: 2rem 5%; // Use rem and percentage
   display: flex;
   width: 100%;
-  height: 40vh;
-  background-color: red;
+  min-height: 40vh;
+  background-color: #f8f9fa; // A light gray background
+  gap: 2rem;
+
   .hero-main-left {
     display: flex;
-    align-items: start;
+    align-items: flex-start; // align-items: start is fine
     flex-direction: column;
     flex: 1;
-    gap: 20px;
+    gap: 1rem; // smaller gap
+    border-right: 1px solid #dee2e6; // Add a subtle border
+    padding-right: 2rem;
   }
+
   .hero-right {
     flex: 2;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: center; // center might be better than space-between
+    gap: 2rem;
+    background-color: #e9ecef; // another light gray
+    padding: 2rem;
+    border-radius: 8px;
+
+    .hero-right-left {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+
+      h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+      }
+      p {
+        font-size: 1rem;
+        cursor: pointer;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .hero-right-right {
+      text-align: center;
+      p {
+        font-size: 1rem;
+      }
+      h2 {
+        font-size: 2rem;
+        color: #dc3545; // accent color for promo
+        margin: 0.5rem 0;
+      }
+      button {
+        background-color: #28a745; // green for "shop now"
+        color: white;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+        border-radius: 5px;
+        margin-top: 1rem;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #218838;
+        }
+      }
+    }
+  }
+
+  .hero-item {
+    font-size: 1rem; // smaller font size
+    cursor: pointer;
+    &:hover {
+      color: #007bff; // blue on hover
+    }
+  }
+}
+
+// Media queries for responsiveness
+@media (max-width: 992px) {
+  .hero-section {
+    flex-direction: column;
+    .hero-main-left {
+      border-right: none;
+      padding-right: 0;
+      border-bottom: 1px solid #dee2e6;
+      padding-bottom: 1rem;
+      // On smaller screens, maybe a row layout is better for the nav items
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 1rem 2%;
+  }
+  .hero-right {
+    flex-direction: column;
+    text-align: center;
   }
 }
